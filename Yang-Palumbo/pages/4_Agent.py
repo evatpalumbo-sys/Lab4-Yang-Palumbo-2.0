@@ -121,7 +121,7 @@ os.environ["GOOGLE_API_KEY"] = st.secrets["GOOGLE_API_KEY"]
 from pydantic_ai import Agent
 
 agent = Agent(
-    "google:gemini-2.5-flash",
+    "google:gemini-3.5-flash",
     tools=[
         get_vulnerability_by_cve,
         get_vendor_vulnerabilities,
