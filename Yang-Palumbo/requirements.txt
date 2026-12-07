@@ -1,0 +1,4 @@
+requests
+pydantic-ai>=1.0,<2
+pandas
+streamlit>=1.45,<2
